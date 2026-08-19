@@ -1,0 +1,21 @@
+{
+  "name": "first_project",
+  "version": "1.0.0",
+  "description": "Meu primeiro projeto Node",
+  "license": "ISC",
+  "author": "karlos",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+} 
